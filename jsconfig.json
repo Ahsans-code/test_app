@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      "src/*": [
+        "*"
+      ],
+      "components/*": [
+        "components/*"
+      ],
+      "utils/*": [
+        "utils/*"
+      ],
+      "screens/*": [
+        "screens/*"
+      ],
+      "assets/*": [
+        "assets/*"
+      ],
+      "core/*": [
+        "core/*"
+      ],
+      "theme/*": [
+        "theme/*"
+      ]
+    }
+  }
+}
